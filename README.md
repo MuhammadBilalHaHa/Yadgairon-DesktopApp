@@ -1,34 +1,76 @@
-# electron
+# ⚡ Yadgairon
 
-An Electron application with React
+**An Electron application with React**
 
-## Recommended IDE Setup
+---
 
-- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+## 🧠 About Yadgairon
 
-## Project Setup
+Yadgairon is a modern knowledge and memory management application built by **Muhammad Bilal**. It is designed to help you store, organize, and manage important notes and technical information in one clean, fast, and distraction-free workspace.
 
-### Install
+---
+
+## 💻 Recommended IDE Setup
+
+* [VSCode](https://code.visualstudio.com/)
+* [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+---
+
+## 🚀 Project Setup
+
+### 📦 Install Dependencies
 
 ```bash
-$ npm install
+npm install
 ```
 
-### Development
+### 🧪 Development Mode
 
 ```bash
-$ npm run dev
+npm run dev
 ```
 
-### Build
+---
+
+## 🏗️ Build Application
+
+### 🪟 Windows
 
 ```bash
-# For windows
-$ npm run build:win
-
-# For macOS
-$ npm run build:mac
-
-# For Linux
-$ npm run build:linux
+npm run build:win
 ```
+
+### 🍎 macOS
+
+```bash
+npm run build:mac
+```
+
+### 🐧 Linux
+
+```bash
+npm run build:linux
+```
+
+---
+
+## ✨ Features
+
+* 📝 Store and manage personal notes
+* 📚 Organize technical knowledge in one place
+* ⚡ Fast and responsive Electron UI
+* 🎯 Simple, minimal, and distraction-free design
+
+---
+
+## 👨‍💻 Developer
+
+**Muhammad Bilal**
+
+---
+
+## 📌 Version
+
+**v1.0**
